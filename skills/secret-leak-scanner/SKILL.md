@@ -15,7 +15,7 @@ triggers:
 - hardcoded password
 - credential leak
 - pre-commit scan
-slug: secret-leak-scanner
+slug: secret-leak-audit
 summary: "离线扫描目录里的硬编码密钥：云密钥、令牌、私钥块、JWT 与通用赋值，命中只显示脱敏片段。"
 tags: [security, secrets, pre-commit, scanner]
 license: MIT
