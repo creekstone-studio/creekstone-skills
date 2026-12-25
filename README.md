@@ -1,6 +1,6 @@
 # Creekstone Skills
 
-Forty small, offline, zero-dependency agent skills for everyday repository work: linting SKILL.md files, Dockerfiles, SQL, Markdown, GitHub Actions, shell scripts and Kubernetes manifests; release notes, SemVer and Python API-surface diffs; secret, env var, i18n, license, gitignore, permission, port, TOML, TLS certificate, HTTP header and Unicode confusable audits; OpenAPI, CSV, JSON, npm lockfile, JSON Schema, SQLite, Compose and CIDR checks; coverage gaps, dead code, flaky tests, cron explanations, log clustering, regex explanation, JWT inspection, HTTP status guidance and Python import-cycle detection.
+Fifty small, offline, zero-dependency agent skills for everyday repository work: linting SKILL.md files, Dockerfiles, SQL, Markdown, GitHub Actions, shell scripts and Kubernetes manifests; release notes, SemVer and Python API-surface diffs; secret, env var, i18n, license, gitignore, permission, port, TOML, TLS certificate, HTTP header and Unicode confusable audits; OpenAPI, CSV, JSON, npm lockfile, JSON Schema, SQLite, Compose and CIDR checks; coverage gaps, dead code, flaky tests, cron explanations, log clustering, regex explanation, JWT inspection, HTTP status guidance and Python import-cycle detection; JSONPath extraction, CSV/JSON conversion, YAML validation, ISO-8601 date arithmetic, URL query auditing, offline password entropy, commit message linting, Markdown TOC checks, CSV duplicate detection and strict Base64/Hex codec validation.
 
 Every skill ships a Python 3 standard-library script, a `SKILL.md` with usage and exit codes, and a `showcase.md` with a real run. No network calls, no third-party packages, read-only by default.
 
@@ -73,6 +73,21 @@ Or copy any folder under `skills/` into your agent's skills directory.
 | [toml-config-check](skills/toml-config-check/SKILL.md) | TOML syntax, duplicate keys, debug flags, disabled TLS and plain secrets | any finding |
 | [k8s-manifest-check](skills/k8s-manifest-check/SKILL.md) | Privileged, hostNetwork, floating tags, missing limits, hostPath and Secrets | any finding |
 | [python-api-surface](skills/python-api-surface/SKILL.md) | AST snapshot and breaking-change diff of public Python API signatures | any HIGH/MEDIUM breaking change |
+
+### Batch 5 — Data, encoding and everyday workflows
+
+| Skill | What it does | Exit code 1 when |
+|---|---|---|
+| [json-path-extract](skills/json-path-extract/SKILL.md) | JSONPath subset: keys, indexes, wildcards, recursive descent and filters | no match (`2` for syntax or input error) |
+| [csv-json-convert](skills/csv-json-convert/SKILL.md) | CSV to JSON/NDJSON with type inference, BOM handling and row-width checks | any conversion finding |
+| [yaml-config-check](skills/yaml-config-check/SKILL.md) | Stdlib-only YAML indentation, duplicate keys and risky settings | any finding (`2` for unclosed quote) |
+| [iso-date-calc](skills/iso-date-calc/SKILL.md) | ISO-8601 differences, calendar shifts and fixed-offset conversion | informational timezone finding |
+| [url-query-inspect](skills/url-query-inspect/SKILL.md) | URL decomposition, duplicate/tracking/sensitive parameter audit with redaction | any finding |
+| [password-entropy-audit](skills/password-entropy-audit/SKILL.md) | Offline entropy, weak-password, keyboard-pattern and personal-hint audit | grade is not `strong` |
+| [commit-message-lint](skills/commit-message-lint/SKILL.md) | Conventional Commits validation for files, stdin or `git log` | any HIGH finding |
+| [markdown-toc-check](skills/markdown-toc-check/SKILL.md) | Heading hierarchy, duplicate anchors and TOC block sync checks | any finding |
+| [csv-duplicate-check](skills/csv-duplicate-check/SKILL.md) | Exact duplicate rows, primary-key collisions and blank key detection | any finding |
+| [base64-codec-check](skills/base64-codec-check/SKILL.md) | Strict Base64, URL-safe and Hex codec with canonical and UTF-8 checks | any finding |
 
 ## Conventions
 

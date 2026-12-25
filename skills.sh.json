@@ -64,6 +64,21 @@
         "http-header-audit",
         "k8s-manifest-check"
       ]
+    },
+    {
+      "name": "Data & Encoding",
+      "skills": [
+        "json-path-extract",
+        "csv-json-convert",
+        "yaml-config-check",
+        "iso-date-calc",
+        "url-query-inspect",
+        "password-entropy-audit",
+        "commit-message-lint",
+        "markdown-toc-check",
+        "csv-duplicate-check",
+        "base64-codec-check"
+      ]
     }
   ]
 }
