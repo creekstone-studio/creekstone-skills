@@ -9,7 +9,10 @@
         "i18n-locale-audit",
         "gitignore-checker",
         "license-compliance-scan",
-        "file-permission-audit"
+        "file-permission-audit",
+        "bash-strict-check",
+        "html-meta-audit",
+        "toml-config-check"
       ]
     },
     {
@@ -21,7 +24,8 @@
         "npm-lockfile-audit",
         "json-schema-validate",
         "semver-range-check",
-        "config-json-diff"
+        "config-json-diff",
+        "python-api-surface"
       ]
     },
     {
@@ -33,7 +37,9 @@
         "dockerfile-lint",
         "log-error-cluster",
         "coverage-gap-report",
-        "port-conflict-finder"
+        "port-conflict-finder",
+        "csv-schema-profile",
+        "ip-cidr-calc"
       ]
     },
     {
@@ -43,7 +49,8 @@
         "sql-antipattern-lint",
         "import-cycle-finder",
         "markdown-link-check",
-        "dead-code-finder"
+        "dead-code-finder",
+        "unicode-confusable-scan"
       ]
     },
     {
@@ -52,7 +59,10 @@
         "docker-compose-check",
         "github-actions-lint",
         "http-status-explainer",
-        "jwt-decoder"
+        "jwt-decoder",
+        "tls-cert-inspect",
+        "http-header-audit",
+        "k8s-manifest-check"
       ]
     }
   ]

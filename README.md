@@ -1,6 +1,6 @@
 # Creekstone Skills
 
-Thirty small, offline, zero-dependency agent skills for everyday repository work: linting SKILL.md files, Dockerfiles, SQL, Markdown and GitHub Actions; release notes and SemVer; secret, env var, i18n, license, gitignore, permission and port audits; OpenAPI, CSV, JSON, npm lockfile, JSON Schema, SQLite and Compose checks; coverage gaps, dead code, flaky tests, cron explanations, log clustering, regex explanation, JWT inspection, HTTP status guidance and Python import-cycle detection.
+Forty small, offline, zero-dependency agent skills for everyday repository work: linting SKILL.md files, Dockerfiles, SQL, Markdown, GitHub Actions, shell scripts and Kubernetes manifests; release notes, SemVer and Python API-surface diffs; secret, env var, i18n, license, gitignore, permission, port, TOML, TLS certificate, HTTP header and Unicode confusable audits; OpenAPI, CSV, JSON, npm lockfile, JSON Schema, SQLite, Compose and CIDR checks; coverage gaps, dead code, flaky tests, cron explanations, log clustering, regex explanation, JWT inspection, HTTP status guidance and Python import-cycle detection.
 
 Every skill ships a Python 3 standard-library script, a `SKILL.md` with usage and exit codes, and a `showcase.md` with a real run. No network calls, no third-party packages, read-only by default.
 
@@ -58,6 +58,21 @@ Or copy any folder under `skills/` into your agent's skills directory.
 | [coverage-gap-report](skills/coverage-gap-report/SKILL.md) | Cobertura XML ranked by risk with compacted uncovered line ranges | any file below `--min-coverage` |
 | [file-permission-audit](skills/file-permission-audit/SKILL.md) | World-writable files, exposed secrets, setuid bits and missing shebangs | any error (`--strict` for warnings) |
 | [port-conflict-finder](skills/port-conflict-finder/SKILL.md) | Static port inventory across compose, `.env`, Dockerfile and server configs | duplicate port declaration |
+
+### Batch 4 — Shell, crypto, network and config safety
+
+| Skill | What it does | Exit code 1 when |
+|---|---|---|
+| [bash-strict-check](skills/bash-strict-check/SKILL.md) | Strict mode, unquoted variables, `eval`, `rm -rf` and `curl \| sh` checks | any finding |
+| [tls-cert-inspect](skills/tls-cert-inspect/SKILL.md) | Offline PEM X.509 expiry, SAN, weak signature and short RSA key audit | any finding |
+| [http-header-audit](skills/http-header-audit/SKILL.md) | Nginx/Apache/Express/HTML security headers and weak CSP/HSTS values | any finding |
+| [ip-cidr-calc](skills/ip-cidr-calc/SKILL.md) | CIDR containment, pairwise overlaps, subnet splitting and route summarizing | containment or overlap findings |
+| [csv-schema-profile](skills/csv-schema-profile/SKILL.md) | Column type inference, null/unique rates, duplicate headers and mixed types | any quality finding |
+| [html-meta-audit](skills/html-meta-audit/SKILL.md) | HTML `lang`, title, description, viewport, OG, `img alt` and duplicate ids | any finding |
+| [unicode-confusable-scan](skills/unicode-confusable-scan/SKILL.md) | Zero-width chars, bidi overrides, homoglyphs and control characters | high-severity finding (or any with `--strict`) |
+| [toml-config-check](skills/toml-config-check/SKILL.md) | TOML syntax, duplicate keys, debug flags, disabled TLS and plain secrets | any finding |
+| [k8s-manifest-check](skills/k8s-manifest-check/SKILL.md) | Privileged, hostNetwork, floating tags, missing limits, hostPath and Secrets | any finding |
+| [python-api-surface](skills/python-api-surface/SKILL.md) | AST snapshot and breaking-change diff of public Python API signatures | any HIGH/MEDIUM breaking change |
 
 ## Conventions
 
