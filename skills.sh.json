@@ -8,7 +8,8 @@
         "env-var-audit",
         "i18n-locale-audit",
         "gitignore-checker",
-        "license-compliance-scan"
+        "license-compliance-scan",
+        "file-permission-audit"
       ]
     },
     {
@@ -18,7 +19,9 @@
         "openapi-breaking-diff",
         "sqlite-schema-diff",
         "npm-lockfile-audit",
-        "json-schema-validate"
+        "json-schema-validate",
+        "semver-range-check",
+        "config-json-diff"
       ]
     },
     {
@@ -28,7 +31,9 @@
         "cron-expression-explainer",
         "csv-key-diff-report",
         "dockerfile-lint",
-        "log-error-cluster"
+        "log-error-cluster",
+        "coverage-gap-report",
+        "port-conflict-finder"
       ]
     },
     {
@@ -37,7 +42,17 @@
         "regex-explainer",
         "sql-antipattern-lint",
         "import-cycle-finder",
-        "markdown-link-check"
+        "markdown-link-check",
+        "dead-code-finder"
+      ]
+    },
+    {
+      "name": "Security & Runtime",
+      "skills": [
+        "docker-compose-check",
+        "github-actions-lint",
+        "http-status-explainer",
+        "jwt-decoder"
       ]
     }
   ]

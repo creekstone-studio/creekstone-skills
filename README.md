@@ -1,6 +1,6 @@
 # Creekstone Skills
 
-Twenty small, offline, zero-dependency agent skills for everyday repository work: linting SKILL.md files, Dockerfiles, SQL and Markdown; release notes and SemVer; secret, env var, i18n, license and gitignore audits; OpenAPI, CSV, npm lockfile, JSON Schema and SQLite diffs; flaky test detection, cron explanations, log clustering, regex explanation and Python import-cycle detection.
+Thirty small, offline, zero-dependency agent skills for everyday repository work: linting SKILL.md files, Dockerfiles, SQL, Markdown and GitHub Actions; release notes and SemVer; secret, env var, i18n, license, gitignore, permission and port audits; OpenAPI, CSV, JSON, npm lockfile, JSON Schema, SQLite and Compose checks; coverage gaps, dead code, flaky tests, cron explanations, log clustering, regex explanation, JWT inspection, HTTP status guidance and Python import-cycle detection.
 
 Every skill ships a Python 3 standard-library script, a `SKILL.md` with usage and exit codes, and a `showcase.md` with a real run. No network calls, no third-party packages, read-only by default.
 
@@ -43,6 +43,21 @@ Or copy any folder under `skills/` into your agent's skills directory.
 | [sql-antipattern-lint](skills/sql-antipattern-lint/SKILL.md) | `SELECT *`, missing `WHERE`, `= NULL`, injection-prone SQL checks | any error (`--strict` for warnings) |
 | [import-cycle-finder](skills/import-cycle-finder/SKILL.md) | Python AST import graph + Tarjan SCC cycle detection | any circular import |
 | [markdown-link-check](skills/markdown-link-check/SKILL.md) | Offline relative links, images and heading-anchor validation | any broken local link |
+
+### Batch 3 — CI, deployment and developer diagnostics
+
+| Skill | What it does | Exit code 1 when |
+|---|---|---|
+| [docker-compose-check](skills/docker-compose-check/SKILL.md) | Compose dependency cycles, host port collisions, undeclared volumes and secrets | any error (`--strict` for warnings) |
+| [github-actions-lint](skills/github-actions-lint/SKILL.md) | Unpinned actions, `write-all`, secret echoes and missing timeouts | any error (`--strict` for warnings) |
+| [http-status-explainer](skills/http-status-explainer/SKILL.md) | 60+ HTTP status codes with retry, cache and troubleshooting guidance | unassigned/unknown code |
+| [jwt-decoder](skills/jwt-decoder/SKILL.md) | Offline JWT decode (no signature verification), `alg:none`, expiry and claim risks | any error-level finding |
+| [semver-range-check](skills/semver-range-check/SKILL.md) | npm-style SemVer range evaluation and highest matching candidate | no version satisfies range |
+| [config-json-diff](skills/config-json-diff/SKILL.md) | Path-level JSON diff including type changes and `--ignore` prefixes | any added, removed or changed path |
+| [dead-code-finder](skills/dead-code-finder/SKILL.md) | AST-based unreferenced top-level functions, classes and variables | any unused candidate |
+| [coverage-gap-report](skills/coverage-gap-report/SKILL.md) | Cobertura XML ranked by risk with compacted uncovered line ranges | any file below `--min-coverage` |
+| [file-permission-audit](skills/file-permission-audit/SKILL.md) | World-writable files, exposed secrets, setuid bits and missing shebangs | any error (`--strict` for warnings) |
+| [port-conflict-finder](skills/port-conflict-finder/SKILL.md) | Static port inventory across compose, `.env`, Dockerfile and server configs | duplicate port declaration |
 
 ## Conventions
 
