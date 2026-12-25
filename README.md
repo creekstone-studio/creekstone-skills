@@ -1,6 +1,6 @@
 # Creekstone Skills
 
-Ten small, offline, zero-dependency agent skills for everyday repository work: linting SKILL.md files, release notes and SemVer, secret scanning, env var audits, i18n locale audits, OpenAPI breaking-change checks, CSV keyed diffs, flaky test detection, cron explanations and SQLite schema diffs.
+Twenty small, offline, zero-dependency agent skills for everyday repository work: linting SKILL.md files, Dockerfiles, SQL and Markdown; release notes and SemVer; secret, env var, i18n, license and gitignore audits; OpenAPI, CSV, npm lockfile, JSON Schema and SQLite diffs; flaky test detection, cron explanations, log clustering, regex explanation and Python import-cycle detection.
 
 Every skill ships a Python 3 standard-library script, a `SKILL.md` with usage and exit codes, and a `showcase.md` with a real run. No network calls, no third-party packages, read-only by default.
 
@@ -14,6 +14,8 @@ Or copy any folder under `skills/` into your agent's skills directory.
 
 ## Skills
 
+### Batch 1 — Repo QA, release and ops
+
 | Skill | What it does | Exit code 1 when |
 |---|---|---|
 | [skill-md-linter](skills/skill-md-linter/SKILL.md) | Lint `SKILL.md` frontmatter, naming, SemVer, body length and placeholders | any fatal finding |
@@ -26,6 +28,21 @@ Or copy any folder under `skills/` into your agent's skills directory.
 | [flaky-test-finder](skills/flaky-test-finder/SKILL.md) | Find tests that both pass and fail across JUnit XML runs | any flaky test |
 | [cron-expression-explainer](skills/cron-expression-explainer/SKILL.md) | Explain 5-field cron, compute next runs, flag the OR-semantics trap | invalid crontab line |
 | [sqlite-schema-diff](skills/sqlite-schema-diff/SKILL.md) | Table/column/index diff between two SQLite files + migration sketch | any schema difference |
+
+### Batch 2 — Security, supply chain and static analysis
+
+| Skill | What it does | Exit code 1 when |
+|---|---|---|
+| [gitignore-checker](skills/gitignore-checker/SKILL.md) | Audit `.gitignore` coverage for secrets and test path ignore status | coverage gap or tracked path |
+| [dockerfile-lint](skills/dockerfile-lint/SKILL.md) | Floating tags, root user, unsafe installs, secret ENV and layer hygiene | any error (`--strict` for warnings) |
+| [npm-lockfile-audit](skills/npm-lockfile-audit/SKILL.md) | `package.json` vs `package-lock.json` drift and semver range check | missing, mismatched or extraneous entry |
+| [license-compliance-scan](skills/license-compliance-scan/SKILL.md) | Node/Python dependency licenses vs allow/deny policy | denied or unknown license |
+| [json-schema-validate](skills/json-schema-validate/SKILL.md) | Draft-07 subset JSON Schema validation with JSON-path errors | any validation error |
+| [log-error-cluster](skills/log-error-cluster/SKILL.md) | Normalize and cluster log lines, rank recurring error templates | any error-level cluster |
+| [regex-explainer](skills/regex-explainer/SKILL.md) | Token-by-token regex explanation, sample tests and ReDoS hints | sample expectation mismatch |
+| [sql-antipattern-lint](skills/sql-antipattern-lint/SKILL.md) | `SELECT *`, missing `WHERE`, `= NULL`, injection-prone SQL checks | any error (`--strict` for warnings) |
+| [import-cycle-finder](skills/import-cycle-finder/SKILL.md) | Python AST import graph + Tarjan SCC cycle detection | any circular import |
+| [markdown-link-check](skills/markdown-link-check/SKILL.md) | Offline relative links, images and heading-anchor validation | any broken local link |
 
 ## Conventions
 

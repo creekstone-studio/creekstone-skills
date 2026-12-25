@@ -6,7 +6,9 @@
         "skill-md-linter",
         "secret-leak-scanner",
         "env-var-audit",
-        "i18n-locale-audit"
+        "i18n-locale-audit",
+        "gitignore-checker",
+        "license-compliance-scan"
       ]
     },
     {
@@ -14,7 +16,9 @@
       "skills": [
         "changelog-semver-writer",
         "openapi-breaking-diff",
-        "sqlite-schema-diff"
+        "sqlite-schema-diff",
+        "npm-lockfile-audit",
+        "json-schema-validate"
       ]
     },
     {
@@ -22,7 +26,18 @@
       "skills": [
         "flaky-test-finder",
         "cron-expression-explainer",
-        "csv-key-diff-report"
+        "csv-key-diff-report",
+        "dockerfile-lint",
+        "log-error-cluster"
+      ]
+    },
+    {
+      "name": "Static Analysis",
+      "skills": [
+        "regex-explainer",
+        "sql-antipattern-lint",
+        "import-cycle-finder",
+        "markdown-link-check"
       ]
     }
   ]
