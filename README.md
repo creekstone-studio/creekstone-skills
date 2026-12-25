@@ -1,6 +1,6 @@
 # Creekstone Skills
 
-Fifty small, offline, zero-dependency agent skills for everyday repository work: linting SKILL.md files, Dockerfiles, SQL, Markdown, GitHub Actions, shell scripts and Kubernetes manifests; release notes, SemVer and Python API-surface diffs; secret, env var, i18n, license, gitignore, permission, port, TOML, TLS certificate, HTTP header and Unicode confusable audits; OpenAPI, CSV, JSON, npm lockfile, JSON Schema, SQLite, Compose and CIDR checks; coverage gaps, dead code, flaky tests, cron explanations, log clustering, regex explanation, JWT inspection, HTTP status guidance and Python import-cycle detection; JSONPath extraction, CSV/JSON conversion, YAML validation, ISO-8601 date arithmetic, URL query auditing, offline password entropy, commit message linting, Markdown TOC checks, CSV duplicate detection and strict Base64/Hex codec validation.
+Sixty small, offline, zero-dependency agent skills for everyday repository work: linting SKILL.md files, Dockerfiles, SQL, Markdown, GitHub Actions, shell scripts and Kubernetes manifests; release notes, SemVer and Python API-surface diffs; secret, env var, i18n, license, gitignore, permission, port, TOML, TLS certificate, HTTP header and Unicode confusable audits; OpenAPI, CSV, JSON, npm lockfile, JSON Schema, SQLite, Compose and CIDR checks; coverage gaps, dead code, flaky tests, cron explanations, log clustering, regex explanation, JWT inspection, HTTP status guidance and Python import-cycle detection; JSONPath extraction, CSV/JSON conversion, YAML validation, ISO-8601 date arithmetic, URL query auditing, offline password entropy, commit message linting, Markdown TOC checks, CSV duplicate detection and strict Base64/Hex codec validation; plus deterministic companions for high-demand AI coding workflows — code review diff risk, session handoff, architecture layer mapping, TDD test scaffolds, issue triage, stack trace triage, near-duplicate functions, pre-commit coverage, trust boundary inventory and static HTML accessibility audits.
 
 Every skill ships a Python 3 standard-library script, a `SKILL.md` with usage and exit codes, and a `showcase.md` with a real run. No network calls, no third-party packages, read-only by default.
 
@@ -88,6 +88,16 @@ Or copy any folder under `skills/` into your agent's skills directory.
 | [markdown-toc-check](skills/markdown-toc-check/SKILL.md) | Heading hierarchy, duplicate anchors and TOC block sync checks | any finding |
 | [csv-duplicate-check](skills/csv-duplicate-check/SKILL.md) | Exact duplicate rows, primary-key collisions and blank key detection | any finding |
 | [base64-codec-check](skills/base64-codec-check/SKILL.md) | Strict Base64, URL-safe and Hex codec with canonical and UTF-8 checks | any finding |
+| [diff-review-risk-audit](skills/diff-review-risk-audit/SKILL.md) | Deterministic code review risk level and merge checklist for a unified diff | any HIGH/MEDIUM finding |
+| [repo-handoff-brief](skills/repo-handoff-brief/SKILL.md) | Sanitized session handoff brief from git state and open markers | uncommitted work or open markers |
+| [dependency-layer-map](skills/dependency-layer-map/SKILL.md) | Architecture layer map, entrypoints, hubs and reverse layer violations | any reverse layer dependency |
+| [tdd-test-scaffold](skills/tdd-test-scaffold/SKILL.md) | Pytest test-case skeleton and boundary plan from Python AST | any high-complexity callable |
+| [issue-triage-router](skills/issue-triage-router/SKILL.md) | Rule-based issue category, P0-P3 priority, labels and PII redaction | P0/P1 or missing details |
+| [stack-trace-triage](skills/stack-trace-triage/SKILL.md) | Cluster Python/JS/Java exceptions by top application frame | any exception stack trace |
+| [near-duplicate-code-scan](skills/near-duplicate-code-scan/SKILL.md) | AST fingerprint scan for renamed near-duplicate functions | any duplicate pair |
+| [precommit-coverage-audit](skills/precommit-coverage-audit/SKILL.md) | Pre-commit hook coverage across lint, format, secret, test and typecheck | coverage < 100% |
+| [trust-boundary-audit](skills/trust-boundary-audit/SKILL.md) | Static security audit inventory of entrypoints, sources and sinks | any sink or permissive config |
+| [a11y-static-audit](skills/a11y-static-audit/SKILL.md) | Static HTML accessibility checklist and score with line numbers | any accessibility finding |
 
 ## Conventions
 

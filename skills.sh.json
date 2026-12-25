@@ -79,6 +79,21 @@
         "csv-duplicate-check",
         "base64-codec-check"
       ]
+    },
+    {
+      "name": "Workflow & Quality",
+      "skills": [
+        "diff-review-risk-audit",
+        "repo-handoff-brief",
+        "dependency-layer-map",
+        "tdd-test-scaffold",
+        "issue-triage-router",
+        "stack-trace-triage",
+        "near-duplicate-code-scan",
+        "precommit-coverage-audit",
+        "trust-boundary-audit",
+        "a11y-static-audit"
+      ]
     }
   ]
 }

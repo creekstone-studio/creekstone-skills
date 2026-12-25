@@ -1,0 +1,83 @@
+# Creekstone Skills
+
+> 60 offline, zero-dependency, read-only agent skills with Python 3 standard-library scripts.
+> Install all: `npx skills@latest add creekstone-studio/creekstone-skills -y`
+> Install one: `npx skills@latest add creekstone-studio/creekstone-skills --skill <name> -y`
+> Source: https://github.com/creekstone-studio/creekstone-skills
+> Directory: https://skills.sh/creekstone-studio/creekstone-skills
+
+## High-demand workflow entrypoints
+
+- [diff-review-risk-audit](skills/diff-review-risk-audit/SKILL.md): Deterministic code review risk audit for unified diffs with a merge checklist. Keywords: code review, diff audit, pull request review, merge risk, review checklist.
+- [repo-handoff-brief](skills/repo-handoff-brief/SKILL.md): Sanitized agent handoff brief from git status and open repository tasks. Keywords: handoff, session handoff, agent handoff, context compaction, handover brief.
+- [dependency-layer-map](skills/dependency-layer-map/SKILL.md): Offline architecture layer map for Python with entrypoints, hubs and Mermaid export. Keywords: architecture, codebase map, dependency map, layer violation, mermaid flowchart.
+- [tdd-test-scaffold](skills/tdd-test-scaffold/SKILL.md): Offline pytest skeleton and boundary-case planner from Python AST. Keywords: tdd, unit test, pytest scaffold, test plan, boundary cases.
+- [issue-triage-router](skills/issue-triage-router/SKILL.md): Rule-based issue triage router with priority, labels, routing and privacy redaction. Keywords: triage, issue triage, bug report, priority labels, ticket routing.
+- [stack-trace-triage](skills/stack-trace-triage/SKILL.md): Offline stack trace triage that clusters exceptions by top application frame. Keywords: diagnosing bugs, stack trace, traceback, log clustering, root cause.
+- [near-duplicate-code-scan](skills/near-duplicate-code-scan/SKILL.md): Offline AST fingerprint scanner for renamed near-duplicate Python functions. Keywords: duplicate, near duplicate, copy paste detection, dry, refactor audit.
+- [precommit-coverage-audit](skills/precommit-coverage-audit/SKILL.md): Offline pre-commit hook coverage score and missing guard report. Keywords: pre commit, pre-commit, git hooks, hook audit, commit guard.
+- [trust-boundary-audit](skills/trust-boundary-audit/SKILL.md): Offline security audit inventory of entrypoints, untrusted sources and dangerous sinks. Keywords: security audit, trust boundary, attack surface, owasp, threat model.
+- [a11y-static-audit](skills/a11y-static-audit/SKILL.md): Offline WCAG-oriented static HTML accessibility audit with findings and score. Keywords: accessibility, a11y, wcag, html audit, alt text check.
+
+## All skills
+
+- [a11y-static-audit](skills/a11y-static-audit/SKILL.md): Offline WCAG-oriented static HTML accessibility audit with findings and score.
+- [base64-codec-check](skills/base64-codec-check/SKILL.md): Strict offline Base64, URL-safe and Hex codec with canonical validation.
+- [bash-strict-check](skills/bash-strict-check/SKILL.md): Static shell script audit for strict mode, unquoted variables and unsafe commands.
+- [changelog-semver-writer](skills/changelog-semver-writer/SKILL.md): Generate a grouped CHANGELOG section and SemVer bump suggestion from local git history.
+- [commit-message-lint](skills/commit-message-lint/SKILL.md): Conventional Commits linter for message files, stdin and read-only git log.
+- [config-json-diff](skills/config-json-diff/SKILL.md): Flatten and diff two JSON configs by key path, reporting added, removed and changed values.
+- [coverage-gap-report](skills/coverage-gap-report/SKILL.md): Parse Cobertura XML to rank low-coverage files and compact uncovered line ranges.
+- [cron-expression-explainer](skills/cron-expression-explainer/SKILL.md): Explain five-field cron expressions in English, compute next run times and flag OR-semantics traps.
+- [csv-duplicate-check](skills/csv-duplicate-check/SKILL.md): Offline CSV duplicate row, primary-key collision and blank-key detector.
+- [csv-json-convert](skills/csv-json-convert/SKILL.md): Offline CSV to JSON and NDJSON converter with type inference and format findings.
+- [csv-key-diff-report](skills/csv-key-diff-report/SKILL.md): Keyed diff of two CSV files: added rows, removed rows, changed cells and column changes.
+- [csv-schema-profile](skills/csv-schema-profile/SKILL.md): Offline CSV column profiler for types, nulls, cardinality and data quality issues.
+- [dead-code-finder](skills/dead-code-finder/SKILL.md): AST-based detector for unreferenced top-level functions, classes and variables in Python.
+- [dependency-layer-map](skills/dependency-layer-map/SKILL.md): Offline architecture layer map for Python with entrypoints, hubs and Mermaid export.
+- [diff-review-risk-audit](skills/diff-review-risk-audit/SKILL.md): Deterministic code review risk audit for unified diffs with a merge checklist.
+- [docker-compose-check](skills/docker-compose-check/SKILL.md): Static Compose file audit for dependency cycles, port collisions, undeclared volumes and secrets.
+- [dockerfile-lint](skills/dockerfile-lint/SKILL.md): Static Dockerfile linter for floating tags, root user, unsafe installs and secret-bearing ENV.
+- [env-var-audit](skills/env-var-audit/SKILL.md): Compare env vars referenced in code with .env.example and .env, listing gaps in both directions.
+- [file-permission-audit](skills/file-permission-audit/SKILL.md): Offline permission audit for world-writable files, exposed secrets and setuid bits.
+- [flaky-test-finder](skills/flaky-test-finder/SKILL.md): Detect flaky tests across multiple JUnit XML runs with per-test pass/fail patterns and flake scores.
+- [github-actions-lint](skills/github-actions-lint/SKILL.md): Offline GitHub Actions workflow linter for unpinned actions, secret leaks and over-broad permissions.
+- [gitignore-checker](skills/gitignore-checker/SKILL.md): Audit .gitignore coverage for secrets and build artifacts, and test paths against its rules.
+- [html-meta-audit](skills/html-meta-audit/SKILL.md): Offline HTML metadata, SEO and accessibility baseline audit for static pages.
+- [http-header-audit](skills/http-header-audit/SKILL.md): Static audit of HTTP security headers in Nginx, Apache, Express and HTML configs.
+- [http-status-explainer](skills/http-status-explainer/SKILL.md): Offline HTTP status code reference with retry, caching and debugging guidance.
+- [i18n-locale-audit](skills/i18n-locale-audit/SKILL.md): Compare JSON locale files for missing, extra, empty and placeholder-mismatched translation keys.
+- [import-cycle-finder](skills/import-cycle-finder/SKILL.md): Detect circular imports in a Python package using AST and Tarjan SCC, without importing code.
+- [ip-cidr-calc](skills/ip-cidr-calc/SKILL.md): Offline CIDR calculator for containment, overlap, subnet splitting and summarization.
+- [iso-date-calc](skills/iso-date-calc/SKILL.md): ISO-8601 timestamp arithmetic, fixed-offset timezone conversion and date metadata.
+- [issue-triage-router](skills/issue-triage-router/SKILL.md): Rule-based issue triage router with priority, labels, routing and privacy redaction.
+- [json-path-extract](skills/json-path-extract/SKILL.md): Offline JSONPath extractor with filters, recursion and exact match locations.
+- [json-schema-validate](skills/json-schema-validate/SKILL.md): Offline JSON Schema draft-07 subset validator that reports every violation by JSON path.
+- [jwt-decoder](skills/jwt-decoder/SKILL.md): Decode JWT header and payload offline and flag alg:none, expiry and sensitive claims.
+- [k8s-manifest-check](skills/k8s-manifest-check/SKILL.md): Offline Kubernetes manifest security baseline audit for Pods and Deployments.
+- [license-compliance-scan](skills/license-compliance-scan/SKILL.md): Classify Node and Python dependency licenses against a customizable allow/deny policy.
+- [log-error-cluster](skills/log-error-cluster/SKILL.md): Normalize and cluster log lines to rank recurring errors with counts and line ranges.
+- [markdown-link-check](skills/markdown-link-check/SKILL.md): Offline Markdown link checker for local paths, images and heading anchors.
+- [markdown-toc-check](skills/markdown-toc-check/SKILL.md): Markdown heading hierarchy, anchor collision and table-of-contents validator.
+- [near-duplicate-code-scan](skills/near-duplicate-code-scan/SKILL.md): Offline AST fingerprint scanner for renamed near-duplicate Python functions.
+- [npm-lockfile-audit](skills/npm-lockfile-audit/SKILL.md): Compare package.json dependency ranges against package-lock.json and report drift.
+- [openapi-breaking-diff](skills/openapi-breaking-diff/SKILL.md): Diff two OpenAPI JSON specs and flag breaking changes such as removed fields and new required parameters.
+- [password-entropy-audit](skills/password-entropy-audit/SKILL.md): Offline password entropy and weakness audit that never echoes the plaintext.
+- [port-conflict-finder](skills/port-conflict-finder/SKILL.md): Scan config files for port declarations and duplicate host-port bindings offline.
+- [precommit-coverage-audit](skills/precommit-coverage-audit/SKILL.md): Offline pre-commit hook coverage score and missing guard report.
+- [python-api-surface](skills/python-api-surface/SKILL.md): AST-based public Python API snapshot and breaking-change diff tool.
+- [regex-explainer](skills/regex-explainer/SKILL.md): Explain regex syntax in plain English, test samples and flag backtracking risks offline.
+- [repo-handoff-brief](skills/repo-handoff-brief/SKILL.md): Sanitized agent handoff brief from git status and open repository tasks.
+- [secret-leak-scanner](skills/secret-leak-scanner/SKILL.md): Offline regex scanner for hard-coded API keys, tokens, private keys and password assignments.
+- [semver-range-check](skills/semver-range-check/SKILL.md): Evaluate SemVer versions against npm-style ranges and select the highest matching candidate.
+- [skill-md-linter](skills/skill-md-linter/SKILL.md): Offline SKILL.md linter for frontmatter, naming, SemVer, body length and placeholders.
+- [sql-antipattern-lint](skills/sql-antipattern-lint/SKILL.md): Static SQL linter for SELECT *, missing WHERE, NULL comparisons and injection risks.
+- [sqlite-schema-diff](skills/sqlite-schema-diff/SKILL.md): Diff two SQLite database schemas and sketch ALTER TABLE migration SQL for the changes.
+- [stack-trace-triage](skills/stack-trace-triage/SKILL.md): Offline stack trace triage that clusters exceptions by top application frame.
+- [tdd-test-scaffold](skills/tdd-test-scaffold/SKILL.md): Offline pytest skeleton and boundary-case planner from Python AST.
+- [tls-cert-inspect](skills/tls-cert-inspect/SKILL.md): Offline PEM X.509 certificate inspector for expiry, SAN and weak crypto.
+- [toml-config-check](skills/toml-config-check/SKILL.md): Offline TOML syntax, duplicate-key and risky configuration checker for CI.
+- [trust-boundary-audit](skills/trust-boundary-audit/SKILL.md): Offline security audit inventory of entrypoints, untrusted sources and dangerous sinks.
+- [unicode-confusable-scan](skills/unicode-confusable-scan/SKILL.md): Detect zero-width, bidi-control and confusable Unicode characters in source files.
+- [url-query-inspect](skills/url-query-inspect/SKILL.md): Offline URL decomposition and query-string safety audit with sensitive-value redaction.
+- [yaml-config-check](skills/yaml-config-check/SKILL.md): Stdlib-only YAML indentation, duplicate-key and risky-setting checker.
