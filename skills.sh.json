@@ -1,0 +1,29 @@
+{
+  "groupings": [
+    {
+      "name": "Repo QA",
+      "skills": [
+        "skill-md-linter",
+        "secret-leak-scanner",
+        "env-var-audit",
+        "i18n-locale-audit"
+      ]
+    },
+    {
+      "name": "Release",
+      "skills": [
+        "changelog-semver-writer",
+        "openapi-breaking-diff",
+        "sqlite-schema-diff"
+      ]
+    },
+    {
+      "name": "Testing & Ops",
+      "skills": [
+        "flaky-test-finder",
+        "cron-expression-explainer",
+        "csv-key-diff-report"
+      ]
+    }
+  ]
+}
