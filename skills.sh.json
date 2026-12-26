@@ -94,6 +94,31 @@
         "trust-boundary-audit",
         "a11y-static-audit"
       ]
+    },
+    {
+      "name": "Domain Ops & Reviews",
+      "skills": [
+        "retainer-burn-reconcile",
+        "tax-residency-days-check",
+        "interview-scorecard-audit",
+        "contract-renewal-notice-check",
+        "payroll-overtime-rule-check",
+        "shift-coverage-gap-map",
+        "calibration-due-audit",
+        "loto-permit-conflict-check",
+        "bom-revision-impact",
+        "haccp-ccp-log-gap",
+        "coupon-stack-rule-lint",
+        "subscription-dunning-timeline",
+        "loyalty-points-expiry-audit",
+        "schengen-stay-calculator",
+        "ugc-rights-release-ledger",
+        "terraform-plan-risk-digest",
+        "feature-flag-debt-audit",
+        "sql-migration-lock-check",
+        "dns-zone-migration-diff",
+        "ui-token-drift-audit"
+      ]
     }
   ]
 }

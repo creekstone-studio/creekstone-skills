@@ -1,6 +1,6 @@
 # Creekstone Skills
 
-Sixty small, offline, zero-dependency agent skills for everyday repository work: linting SKILL.md files, Dockerfiles, SQL, Markdown, GitHub Actions, shell scripts and Kubernetes manifests; release notes, SemVer and Python API-surface diffs; secret, env var, i18n, license, gitignore, permission, port, TOML, TLS certificate, HTTP header and Unicode confusable audits; OpenAPI, CSV, JSON, npm lockfile, JSON Schema, SQLite, Compose and CIDR checks; coverage gaps, dead code, flaky tests, cron explanations, log clustering, regex explanation, JWT inspection, HTTP status guidance and Python import-cycle detection; JSONPath extraction, CSV/JSON conversion, YAML validation, ISO-8601 date arithmetic, URL query auditing, offline password entropy, commit message linting, Markdown TOC checks, CSV duplicate detection and strict Base64/Hex codec validation; plus deterministic companions for high-demand AI coding workflows — code review diff risk, session handoff, architecture layer mapping, TDD test scaffolds, issue triage, stack trace triage, near-duplicate functions, pre-commit coverage, trust boundary inventory and static HTML accessibility audits.
+Eighty small, offline, zero-dependency agent skills for everyday repository work: linting SKILL.md files, Dockerfiles, SQL, Markdown, GitHub Actions, shell scripts and Kubernetes manifests; release notes, SemVer and Python API-surface diffs; secret, env var, i18n, license, gitignore, permission, port, TOML, TLS certificate, HTTP header and Unicode confusable audits; OpenAPI, CSV, JSON, npm lockfile, JSON Schema, SQLite, Compose and CIDR checks; coverage gaps, dead code, flaky tests, cron explanations, log clustering, regex explanation, JWT inspection, HTTP status guidance and Python import-cycle detection; JSONPath extraction, CSV/JSON conversion, YAML validation, ISO-8601 date arithmetic, URL query auditing, offline password entropy, commit message linting, Markdown TOC checks, CSV duplicate detection and strict Base64/Hex codec validation; plus deterministic companions for high-demand AI coding workflows — code review diff risk, session handoff, architecture layer mapping, TDD test scaffolds, issue triage, stack trace triage, near-duplicate functions, pre-commit coverage, trust boundary inventory and static HTML accessibility audits.
 
 Every skill ships a Python 3 standard-library script, a `SKILL.md` with usage and exit codes, and a `showcase.md` with a real run. No network calls, no third-party packages, read-only by default.
 
@@ -98,6 +98,33 @@ Or copy any folder under `skills/` into your agent's skills directory.
 | [precommit-coverage-audit](skills/precommit-coverage-audit/SKILL.md) | Pre-commit hook coverage across lint, format, secret, test and typecheck | coverage < 100% |
 | [trust-boundary-audit](skills/trust-boundary-audit/SKILL.md) | Static security audit inventory of entrypoints, sources and sinks | any sink or permissive config |
 | [a11y-static-audit](skills/a11y-static-audit/SKILL.md) | Static HTML accessibility checklist and score with line numbers | any accessibility finding |
+
+### Batch 7 — Professional services, industrial ops, consumer and platform reviews
+
+Twenty reviewed topics from four domains: law-firm retainer and contract renewal checks, cross-border tax days and interview scorecards, payroll overtime, shift coverage, calibration, permit conflicts, BOM revisions and HACCP logs, coupon stacking, dunning timelines, loyalty points, Schengen stays and UGC rights, plus Terraform plans, feature flag debt, SQL migrations, DNS zones and UI token drift.
+
+| Skill | What it does | Exit code 1 when |
+|---|---|---|
+| [retainer-burn-reconcile](skills/retainer-burn-reconcile/SKILL.md) | Retainer balances vs logged hours with over-burn, duplicate and low-balance flags | any flag |
+| [tax-residency-days-check](skills/tax-residency-days-check/SKILL.md) | Days present per person, country and year against a 183-day threshold | anyone at or above threshold |
+| [interview-scorecard-audit](skills/interview-scorecard-audit/SKILL.md) | Missing rounds, blank required items and wide score spread per candidate | any gap or disagreement |
+| [contract-renewal-notice-check](skills/contract-renewal-notice-check/SKILL.md) | Notice deadlines, silent-renewal risk and expiring contracts | anything due or missed |
+| [payroll-overtime-rule-check](skills/payroll-overtime-rule-check/SKILL.md) | Overtime multipliers, weekly limits and suspicious timesheet rows | overtime or bad rows |
+| [shift-coverage-gap-map](skills/shift-coverage-gap-map/SKILL.md) | Headcount gap per shift plus rest-period violations when staff are listed | any gap or rest violation |
+| [calibration-due-audit](skills/calibration-due-audit/SKILL.md) | Calibration due dates, overdue and missing-date instruments | overdue, due soon or missing data |
+| [loto-permit-conflict-check](skills/loto-permit-conflict-check/SKILL.md) | Overlapping permits per location and missing isolation measures | any conflict or missing tag |
+| [bom-revision-impact](skills/bom-revision-impact/SKILL.md) | BOM revision diff with where-used parents for every changed component | any BOM difference |
+| [haccp-ccp-log-gap](skills/haccp-ccp-log-gap/SKILL.md) | CCP out-of-limit readings and missing monitoring intervals | any violation or gap |
+| [coupon-stack-rule-lint](skills/coupon-stack-rule-lint/SKILL.md) | Coupon stacking contradictions, bad values, unknown refs and expiry | any finding |
+| [subscription-dunning-timeline](skills/subscription-dunning-timeline/SKILL.md) | Retry, grace, suspension and cancellation dates for failed invoices | any invoice in dunning |
+| [loyalty-points-expiry-audit](skills/loyalty-points-expiry-audit/SKILL.md) | FIFO redemption, expired lots, expiring points and outstanding liability | expired or expiring points |
+| [schengen-stay-calculator](skills/schengen-stay-calculator/SKILL.md) | 90-days-in-180-days rolling window check with overstay excess | any overstay |
+| [ugc-rights-release-ledger](skills/ugc-rights-release-ledger/SKILL.md) | Creator licence expiry, unpaid fees and unlicensed channel use | any flag |
+| [terraform-plan-risk-digest](skills/terraform-plan-risk-digest/SKILL.md) | Terraform plan JSON scored for destroy, replace, IAM and exposure risks | any risk finding |
+| [feature-flag-debt-audit](skills/feature-flag-debt-audit/SKILL.md) | Feature flag debt score from age, staleness, ownership and zero usage | any flagged flag |
+| [sql-migration-lock-check](skills/sql-migration-lock-check/SKILL.md) | Static scan for lock-heavy and destructive statements in a migration file | any finding |
+| [dns-zone-migration-diff](skills/dns-zone-migration-diff/SKILL.md) | BIND zone diff with SOA, NS, CNAME and TTL issues | any difference or issue |
+| [ui-token-drift-audit](skills/ui-token-drift-audit/SKILL.md) | Design tokens JSON vs CSS custom properties: missing, mismatched, unused, undefined | any drift |
 
 ## Conventions
 
