@@ -119,6 +119,31 @@
         "dns-zone-migration-diff",
         "ui-token-drift-audit"
       ]
+    },
+    {
+      "name": "Dev Workflow & Repo Hygiene",
+      "skills": [
+        "code-review-patch-scan",
+        "bug-diagnosis-evidence-check",
+        "kubernetes-manifest-audit",
+        "architecture-layer-rules",
+        "pre-commit-hooks-audit",
+        "debugging-flags-audit",
+        "email-dns-auth-check",
+        "pull-request-template-audit",
+        "docs-command-drift-check",
+        "refactor-candidate-report",
+        "accessibility-html-audit",
+        "monitoring-alert-rule-audit",
+        "unit-test-quality-audit",
+        "resume-keyword-gap-report",
+        "codebase-onboarding-map",
+        "invoice-total-recheck",
+        "prompt-template-variable-check",
+        "graphql-schema-breaking-diff",
+        "postmortem-gap-check",
+        "cache-header-audit"
+      ]
     }
   ]
 }

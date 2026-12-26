@@ -1,6 +1,6 @@
 # Creekstone Skills
 
-Eighty small, offline, zero-dependency agent skills for everyday repository work: linting SKILL.md files, Dockerfiles, SQL, Markdown, GitHub Actions, shell scripts and Kubernetes manifests; release notes, SemVer and Python API-surface diffs; secret, env var, i18n, license, gitignore, permission, port, TOML, TLS certificate, HTTP header and Unicode confusable audits; OpenAPI, CSV, JSON, npm lockfile, JSON Schema, SQLite, Compose and CIDR checks; coverage gaps, dead code, flaky tests, cron explanations, log clustering, regex explanation, JWT inspection, HTTP status guidance and Python import-cycle detection; JSONPath extraction, CSV/JSON conversion, YAML validation, ISO-8601 date arithmetic, URL query auditing, offline password entropy, commit message linting, Markdown TOC checks, CSV duplicate detection and strict Base64/Hex codec validation; plus deterministic companions for high-demand AI coding workflows — code review diff risk, session handoff, architecture layer mapping, TDD test scaffolds, issue triage, stack trace triage, near-duplicate functions, pre-commit coverage, trust boundary inventory and static HTML accessibility audits.
+One hundred small, offline, zero-dependency agent skills for everyday repository work: linting SKILL.md files, Dockerfiles, SQL, Markdown, GitHub Actions, shell scripts and Kubernetes manifests; release notes, SemVer and Python API-surface diffs; secret, env var, i18n, license, gitignore, permission, port, TOML, TLS certificate, HTTP header and Unicode confusable audits; OpenAPI, CSV, JSON, npm lockfile, JSON Schema, SQLite, Compose and CIDR checks; coverage gaps, dead code, flaky tests, cron explanations, log clustering, regex explanation, JWT inspection, HTTP status guidance and Python import-cycle detection; JSONPath extraction, CSV/JSON conversion, YAML validation, ISO-8601 date arithmetic, URL query auditing, offline password entropy, commit message linting, Markdown TOC checks, CSV duplicate detection and strict Base64/Hex codec validation; plus deterministic companions for high-demand AI coding workflows — code review diff risk, session handoff, architecture layer mapping, TDD test scaffolds, issue triage, stack trace triage, near-duplicate functions, pre-commit coverage, trust boundary inventory and static HTML accessibility audits.
 
 Every skill ships a Python 3 standard-library script, a `SKILL.md` with usage and exit codes, and a `showcase.md` with a real run. No network calls, no third-party packages, read-only by default.
 
@@ -88,6 +88,11 @@ Or copy any folder under `skills/` into your agent's skills directory.
 | [markdown-toc-check](skills/markdown-toc-check/SKILL.md) | Heading hierarchy, duplicate anchors and TOC block sync checks | any finding |
 | [csv-duplicate-check](skills/csv-duplicate-check/SKILL.md) | Exact duplicate rows, primary-key collisions and blank key detection | any finding |
 | [base64-codec-check](skills/base64-codec-check/SKILL.md) | Strict Base64, URL-safe and Hex codec with canonical and UTF-8 checks | any finding |
+
+### Batch 6 — High-demand workflow companions
+
+| Skill | What it does | Exit code 1 when |
+|---|---|---|
 | [diff-review-risk-audit](skills/diff-review-risk-audit/SKILL.md) | Deterministic code review risk level and merge checklist for a unified diff | any HIGH/MEDIUM finding |
 | [repo-handoff-brief](skills/repo-handoff-brief/SKILL.md) | Sanitized session handoff brief from git state and open markers | uncommitted work or open markers |
 | [dependency-layer-map](skills/dependency-layer-map/SKILL.md) | Architecture layer map, entrypoints, hubs and reverse layer violations | any reverse layer dependency |
@@ -125,6 +130,33 @@ Twenty reviewed topics from four domains: law-firm retainer and contract renewal
 | [sql-migration-lock-check](skills/sql-migration-lock-check/SKILL.md) | Static scan for lock-heavy and destructive statements in a migration file | any finding |
 | [dns-zone-migration-diff](skills/dns-zone-migration-diff/SKILL.md) | BIND zone diff with SOA, NS, CNAME and TTL issues | any difference or issue |
 | [ui-token-drift-audit](skills/ui-token-drift-audit/SKILL.md) | Design tokens JSON vs CSS custom properties: missing, mismatched, unused, undefined | any drift |
+
+### Batch 8 — Dynamically probed developer workflow checks
+
+Twenty topics selected from live skills.sh search demand and supply gaps (code review, diagnosing bugs, kubernetes, architecture, pre-commit, debugging, email, pull request, documentation, refactor, accessibility, monitoring, unit test, resume, onboarding, invoice, prompt templates, graphql, postmortem, cache headers). Each was checked for overlap against the previous 80 skills before landing.
+
+| Skill | What it does | Exit code 1 when |
+|---|---|---|
+| [code-review-patch-scan](skills/code-review-patch-scan/SKILL.md) | Patch hygiene scan for code review: debug residue, secrets, conflict markers, missing tests and lock drift | any finding |
+| [bug-diagnosis-evidence-check](skills/bug-diagnosis-evidence-check/SKILL.md) | Bug report evidence score: reproduction steps, environment, version, logs and severity | any missing field or note |
+| [kubernetes-manifest-audit](skills/kubernetes-manifest-audit/SKILL.md) | Kubernetes YAML audit: latest tags, privilege, hostPath, resource limits, probes and bare Pods | any finding |
+| [architecture-layer-rules](skills/architecture-layer-rules/SKILL.md) | Import edges vs declared layers: upward dependencies, layer skips, cycles and fan-out | any violation |
+| [pre-commit-hooks-audit](skills/pre-commit-hooks-audit/SKILL.md) | Pre-commit config audit: floating revs, missing hook ids, local hooks without language, duplicates | any finding |
+| [debugging-flags-audit](skills/debugging-flags-audit/SKILL.md) | Env and config scan for debug toggles, debug log level, profiler endpoints and wildcard CORS | any finding |
+| [email-dns-auth-check](skills/email-dns-auth-check/SKILL.md) | SPF, DKIM, DMARC and MX checks per domain from a DNS record export | any finding |
+| [pull-request-template-audit](skills/pull-request-template-audit/SKILL.md) | PR description audit: issue link, unchecked boxes, test evidence, draft markers and rollback | any finding |
+| [docs-command-drift-check](skills/docs-command-drift-check/SKILL.md) | Documented commands and paths that no longer exist; scripts no doc mentions | any finding |
+| [refactor-candidate-report](skills/refactor-candidate-report/SKILL.md) | Refactor score per file from size, longest function, parameters, branches and TODOs | score reaches threshold |
+| [accessibility-html-audit](skills/accessibility-html-audit/SKILL.md) | Static HTML accessibility: alt text, labels, heading order, duplicate ids and aria-hidden | any finding |
+| [monitoring-alert-rule-audit](skills/monitoring-alert-rule-audit/SKILL.md) | Alert rule audit: for duration, severity, runbook, duplicate names and constant expressions | any finding |
+| [unit-test-quality-audit](skills/unit-test-quality-audit/SKILL.md) | Test audit: no assertion, assert True only, sleep, unexplained skip and empty body | any finding |
+| [resume-keyword-gap-report](skills/resume-keyword-gap-report/SKILL.md) | Resume vs job description keyword match, missing terms, years and contact gaps | any finding |
+| [codebase-onboarding-map](skills/codebase-onboarding-map/SKILL.md) | Reading map for an unfamiliar repo: docs, config, entry points, core modules and tests | any finding |
+| [invoice-total-recheck](skills/invoice-total-recheck/SKILL.md) | Invoice line recalculation vs stated total, duplicate lines, discounts and tax rates | any finding |
+| [prompt-template-variable-check](skills/prompt-template-variable-check/SKILL.md) | Prompt placeholder lint: undefined, unused, malformed, mixed syntax and token budget | any finding |
+| [graphql-schema-breaking-diff](skills/graphql-schema-breaking-diff/SKILL.md) | GraphQL SDL diff: removed fields, enum values, union members, type changes, required args | any breaking change |
+| [postmortem-gap-check](skills/postmortem-gap-check/SKILL.md) | Postmortem sections, action item owners and due dates, timeline entry count | any finding |
+| [cache-header-audit](skills/cache-header-audit/SKILL.md) | Cache-Control conflicts, cacheable sensitive paths, static TTL, validators and immutable | any finding |
 
 ## Conventions
 
